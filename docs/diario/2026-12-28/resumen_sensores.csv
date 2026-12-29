@@ -1,0 +1,16 @@
+Etiqueta,lecturas,minimo,maximo,promedio,alertas
+Ambiente Veterinaria - temp,2787,21.37,26.56,25.26,0
+EL-233 - Freezer derivaciones - temp,2826,-27.69,-25.12,-26.86,0
+EL-356 Heladera Citogenerica - temp,2819,6.37,9.13,6.92,0
+EL-371 Estufa - temp,2817,22.06,26.81,25.32,0
+Heladera Reactivos Cobas Pro - temp,2833,4.94,10.25,5.88,7
+Heladera/Freezer Pasillo - EL-008 Freezer,2715,-26.4,-21.1,-25.16,0
+Heladera/Freezer Pasillo - EL-308 Freezer,2717,-16.62,-4.37,-16.05,0
+Heladera/Freezer Pasillo - EL-370 Heladera,2717,1.44,6.87,4.1,0
+Heladera/Freezer Pasillo - hum1,2715,71.2,76.5,72.77,0
+heladera BM muestras - Freezer,2816,-22.19,-7.06,-19.34,0
+heladera BM muestras - ambiente,2816,15.63,20.88,17.95,0
+heladera BM muestras - heladera,2816,1.62,2.62,2.09,0
+heladera BM reactivos - Freezer,2670,-25.31,-9.44,-23.04,0
+heladera BM reactivos - ambiente,2670,15.81,20.81,18.09,0
+heladera BM reactivos - heladera,2670,1.0,2.69,1.8,0
